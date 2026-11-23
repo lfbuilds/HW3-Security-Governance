@@ -1,0 +1,901 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d12" for="edge" attr.name="trust_type" attr.type="string" />
+  <key id="d11" for="edge" attr.name="trust_id" attr.type="string" />
+  <key id="d10" for="edge" attr.name="misconfig_id" attr.type="string" />
+  <key id="d9" for="edge" attr.name="service" attr.type="string" />
+  <key id="d8" for="edge" attr.name="resulting_privilege" attr.type="string" />
+  <key id="d7" for="edge" attr.name="required_privilege" attr.type="string" />
+  <key id="d6" for="edge" attr.name="cve" attr.type="string" />
+  <key id="d5" for="edge" attr.name="action" attr.type="string" />
+  <key id="d4" for="node" attr.name="goal" attr.type="string" />
+  <key id="d3" for="node" attr.name="initial_scenario" attr.type="string" />
+  <key id="d2" for="node" attr.name="type" attr.type="string" />
+  <key id="d1" for="node" attr.name="privilege" attr.type="string" />
+  <key id="d0" for="node" attr.name="host" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="H01:none">
+      <data key="d0">H01</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H01:user">
+      <data key="d0">H01</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H01:root">
+      <data key="d0">H01</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H02:none">
+      <data key="d0">H02</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H02:user">
+      <data key="d0">H02</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H02:root">
+      <data key="d0">H02</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H03:none">
+      <data key="d0">H03</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H03:user">
+      <data key="d0">H03</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H03:root">
+      <data key="d0">H03</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H04:none">
+      <data key="d0">H04</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H04:user">
+      <data key="d0">H04</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H04:root">
+      <data key="d0">H04</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H05:none">
+      <data key="d0">H05</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H05:user">
+      <data key="d0">H05</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H05:root">
+      <data key="d0">H05</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H06:none">
+      <data key="d0">H06</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H06:user">
+      <data key="d0">H06</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H06:root">
+      <data key="d0">H06</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H07:none">
+      <data key="d0">H07</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H07:user">
+      <data key="d0">H07</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H07:root">
+      <data key="d0">H07</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H08:none">
+      <data key="d0">H08</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H08:user">
+      <data key="d0">H08</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H08:root">
+      <data key="d0">H08</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H09:none">
+      <data key="d0">H09</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H09:user">
+      <data key="d0">H09</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H09:root">
+      <data key="d0">H09</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H10:none">
+      <data key="d0">H10</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H10:user">
+      <data key="d0">H10</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+      <data key="d3">S2</data>
+    </node>
+    <node id="H10:root">
+      <data key="d0">H10</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H11:none">
+      <data key="d0">H11</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H11:user">
+      <data key="d0">H11</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H11:root">
+      <data key="d0">H11</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H12:none">
+      <data key="d0">H12</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H12:user">
+      <data key="d0">H12</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H12:root">
+      <data key="d0">H12</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H13:none">
+      <data key="d0">H13</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H13:user">
+      <data key="d0">H13</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H13:root">
+      <data key="d0">H13</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+      <data key="d4">G2</data>
+    </node>
+    <node id="H14:none">
+      <data key="d0">H14</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H14:user">
+      <data key="d0">H14</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H14:root">
+      <data key="d0">H14</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H15:none">
+      <data key="d0">H15</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H15:user">
+      <data key="d0">H15</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H15:root">
+      <data key="d0">H15</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H16:none">
+      <data key="d0">H16</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H16:user">
+      <data key="d0">H16</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H16:root">
+      <data key="d0">H16</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H17:none">
+      <data key="d0">H17</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H17:user">
+      <data key="d0">H17</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H17:root">
+      <data key="d0">H17</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H18:none">
+      <data key="d0">H18</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H18:user">
+      <data key="d0">H18</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H18:root">
+      <data key="d0">H18</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H19:none">
+      <data key="d0">H19</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H19:user">
+      <data key="d0">H19</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H19:root">
+      <data key="d0">H19</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H20:none">
+      <data key="d0">H20</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H20:user">
+      <data key="d0">H20</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H20:root">
+      <data key="d0">H20</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+      <data key="d4">G1</data>
+    </node>
+    <node id="H21:none">
+      <data key="d0">H21</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H21:user">
+      <data key="d0">H21</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+      <data key="d4">G3</data>
+    </node>
+    <node id="H21:root">
+      <data key="d0">H21</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H22:none">
+      <data key="d0">H22</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H22:user">
+      <data key="d0">H22</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H22:root">
+      <data key="d0">H22</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H23:none">
+      <data key="d0">H23</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H23:user">
+      <data key="d0">H23</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H23:root">
+      <data key="d0">H23</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H24:none">
+      <data key="d0">H24</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H24:user">
+      <data key="d0">H24</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H24:root">
+      <data key="d0">H24</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H25:none">
+      <data key="d0">H25</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H25:user">
+      <data key="d0">H25</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H25:root">
+      <data key="d0">H25</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H26:none">
+      <data key="d0">H26</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H26:user">
+      <data key="d0">H26</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H26:root">
+      <data key="d0">H26</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H27:none">
+      <data key="d0">H27</data>
+      <data key="d1">none</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H27:user">
+      <data key="d0">H27</data>
+      <data key="d1">user</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H27:root">
+      <data key="d0">H27</data>
+      <data key="d1">root</data>
+      <data key="d2">privilege_state</data>
+    </node>
+    <node id="H20:db_user">
+      <data key="d0">H20</data>
+      <data key="d1">db_user</data>
+      <data key="d2">application_privilege_state</data>
+    </node>
+    <node id="internet:none">
+      <data key="d0">internet</data>
+      <data key="d1">none</data>
+      <data key="d2">attacker_entry</data>
+      <data key="d3">S1</data>
+    </node>
+    <edge source="H01:user" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H01:root" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H03:user" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H03:root" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H06:user" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H06:root" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H07:user" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H07:user" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H07:user" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H07:user" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H07:root" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H07:root" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H07:root" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H07:root" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H08:user" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H08:user" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H08:user" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H08:user" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H08:root" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H08:root" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H08:root" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H08:root" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H09:user" target="H09:root" id="0">
+      <data key="d5">local_privilege_escalation</data>
+      <data key="d6">CVE-2021-4034</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+    </edge>
+    <edge source="H09:user" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H09:user" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H09:user" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H09:user" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H09:root" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H09:root" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H09:root" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H09:root" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H10:user" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H10:user" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H10:user" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H10:user" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H10:root" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H10:root" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H10:root" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H10:root" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H11:user" target="H11:root" id="0">
+      <data key="d5">local_privilege_escalation</data>
+      <data key="d6">CVE-2021-3156</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+    </edge>
+    <edge source="H11:user" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H11:user" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H11:user" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H11:user" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H11:root" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H11:root" target="H13:root" id="1">
+      <data key="d5">credential_based_access</data>
+      <data key="d11">T6</data>
+      <data key="d12">cached-domain-admin-credentials</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+    </edge>
+    <edge source="H11:root" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H11:root" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H11:root" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H12:user" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H12:user" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H12:user" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H12:user" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H12:root" target="H13:root" id="0">
+      <data key="d5">remote_privilege_escalation</data>
+      <data key="d6">CVE-2020-1472</data>
+      <data key="d7">root</data>
+      <data key="d8">root</data>
+      <data key="d9">netlogon</data>
+    </edge>
+    <edge source="H12:root" target="H15:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2022-26134</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H12:root" target="H17:user" id="0">
+      <data key="d5">remote_code_execution</data>
+      <data key="d6">CVE-2017-5638</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">http</data>
+    </edge>
+    <edge source="H12:root" target="H26:user" id="0">
+      <data key="d5">ssh_password_guessing</data>
+      <data key="d10">MC2</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+      <data key="d9">ssh</data>
+    </edge>
+    <edge source="H17:user" target="H20:db_user" id="0">
+      <data key="d5">credential_based_access</data>
+      <data key="d11">T9</data>
+      <data key="d12">db-credentials-in-config</data>
+      <data key="d7">user</data>
+      <data key="d8">db_user</data>
+    </edge>
+    <edge source="H17:root" target="H20:db_user" id="0">
+      <data key="d5">credential_based_access</data>
+      <data key="d11">T9</data>
+      <data key="d12">db-credentials-in-config</data>
+      <data key="d7">root</data>
+      <data key="d8">db_user</data>
+    </edge>
+    <edge source="H18:user" target="H18:root" id="0">
+      <data key="d5">local_privilege_escalation</data>
+      <data key="d6">CVE-2022-0847</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+    </edge>
+    <edge source="H20:user" target="H20:root" id="0">
+      <data key="d5">local_privilege_escalation</data>
+      <data key="d6">CVE-2016-5195</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+    </edge>
+    <edge source="H21:user" target="H21:root" id="0">
+      <data key="d5">local_privilege_escalation</data>
+      <data key="d6">CVE-2021-4034</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+    </edge>
+    <edge source="H25:user" target="H25:root" id="0">
+      <data key="d5">local_privilege_escalation</data>
+      <data key="d6">CVE-2021-3156</data>
+      <data key="d7">user</data>
+      <data key="d8">root</data>
+    </edge>
+    <edge source="H25:user" target="H16:user" id="0">
+      <data key="d5">credential_based_access</data>
+      <data key="d11">T5</data>
+      <data key="d12">runner-token</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+    </edge>
+    <edge source="H25:root" target="H16:user" id="0">
+      <data key="d5">credential_based_access</data>
+      <data key="d11">T5</data>
+      <data key="d12">runner-token</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+    </edge>
+    <edge source="H26:user" target="H18:user" id="0">
+      <data key="d5">credential_based_access</data>
+      <data key="d11">T1</data>
+      <data key="d12">ssh-key</data>
+      <data key="d7">user</data>
+      <data key="d8">user</data>
+    </edge>
+    <edge source="H26:root" target="H18:user" id="0">
+      <data key="d5">credential_based_access</data>
+      <data key="d11">T1</data>
+      <data key="d12">ssh-key</data>
+      <data key="d7">root</data>
+      <data key="d8">user</data>
+    </edge>
+  </graph>
+</graphml>

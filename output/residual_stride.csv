@@ -1,0 +1,22 @@
+threat_id,element,stride_category,evidence,applicable_mitigations,selected_mitigations,residual_status,treatment,recommendation
+TH-001,F2,Information Disclosure,Declared HTTP data flow,,,Residual - not directly addressed,Mitigate,Protect F2 using TLS.
+TH-002,F2,Tampering,Declared HTTP data flow,,,Residual - not directly addressed,Mitigate,Protect F2 integrity using TLS.
+TH-003,F8,Information Disclosure,Declared FTP data flow,,,Residual - not directly addressed,Mitigate,Replace FTP with SFTP or FTPS.
+TH-004,F8,Tampering,Declared FTP data flow,,,Residual - not directly addressed,Mitigate,Protect file transfers with SFTP or FTPS.
+TH-005,F10,Information Disclosure,Declared HTTP data flow,,,Residual - not directly addressed,Mitigate,Encrypt the metrics flow F10.
+TH-006,F10,Tampering,Declared HTTP data flow,,,Residual - not directly addressed,Mitigate,Authenticate and protect the integrity of F10.
+TH-007,H01,Information Disclosure,CVE-2021-41773,M01,,Residual - not directly addressed,Mitigate,Patch Apache httpd on H01 (M01).
+TH-008,H04,Information Disclosure,CVE-2019-11510,M03,,Residual - not directly addressed,Mitigate,Patch the VPN gateway H04 (M03).
+TH-009,H05,Tampering,CVE-2011-2523,M04,,Residual - not directly addressed,Mitigate,Retire vulnerable FTP software (M04).
+TH-010,H09,Elevation of Privilege,CVE-2021-4034,M08,,Residual - not directly addressed,Mitigate,Patch polkit on H09 (M08).
+TH-011,H13,Elevation of Privilege,CVE-2020-1472,M07,M07,Addressed by selected control,Mitigate,Maintain the Zerologon patch (M07).
+TH-012,H17,Tampering,CVE-2017-5638,M06,M06,Addressed by selected control,Mitigate,Maintain the Struts patch (M06).
+TH-013,H18,Elevation of Privilege,CVE-2022-0847,,,Residual - not directly addressed,Mitigate,Patch the vulnerable kernel on H18.
+TH-014,H19,Tampering,CVE-2021-44228,,,Residual - not directly addressed,Mitigate,Patch Log4j on H19.
+TH-015,H20,Spoofing,CVE-2012-2122,M09,,Residual - not directly addressed,Mitigate,Upgrade MySQL on H20 (M09).
+TH-016,H20,Elevation of Privilege,CVE-2016-5195,M09,,Residual - not directly addressed,Mitigate,Patch the kernel on H20 (M09).
+TH-017,H21,Elevation of Privilege,CVE-2021-4034,M08,,Residual - not directly addressed,Mitigate,Patch polkit on H21 (M08).
+TH-018,H27,Information Disclosure,CVE-2021-43798,M15,M15,Addressed by selected control,Mitigate,Maintain the Grafana patch (M15).
+TH-019,H12,Spoofing,MC1,M16,,Residual - not directly addressed,Mitigate,Rotate default printer credentials (M16).
+TH-020,H26,Spoofing,MC2,M17,M17,Addressed by selected control,Mitigate,Maintain SSH authentication hardening (M17).
+TH-021,H01,Denial of Service,Internet access to H01 on TCP/HTTPS port 443 (transport protocol assumed),,,Residual - not directly addressed,Mitigate,Introduce rate limiting and DoS protection.

@@ -1,0 +1,163 @@
+cve,cwe,capec,capec_name,status
+CVE-2011-2523,CWE-78,CAPEC-108,Command Line Execution through SQL Injection,mapped
+CVE-2011-2523,CWE-78,CAPEC-15,Command Delimiters,mapped
+CVE-2011-2523,CWE-78,CAPEC-43,Exploiting Multiple Input Interpretation Layers,mapped
+CVE-2011-2523,CWE-78,CAPEC-6,Argument Injection,mapped
+CVE-2011-2523,CWE-78,CAPEC-88,OS Command Injection,mapped
+CVE-2012-2122,CWE-287,CAPEC-114,Authentication Abuse,mapped
+CVE-2012-2122,CWE-287,CAPEC-115,Authentication Bypass,mapped
+CVE-2012-2122,CWE-287,CAPEC-151,Identity Spoofing,mapped
+CVE-2012-2122,CWE-287,CAPEC-194,Fake the Source of Data,mapped
+CVE-2012-2122,CWE-287,CAPEC-22,Exploiting Trust in Client,mapped
+CVE-2012-2122,CWE-287,CAPEC-57,Utilizing REST's Trust in the System Resource to Obtain Sensitive Data,mapped
+CVE-2012-2122,CWE-287,CAPEC-593,Session Hijacking,mapped
+CVE-2012-2122,CWE-287,CAPEC-633,Token Impersonation,mapped
+CVE-2012-2122,CWE-287,CAPEC-650,Upload a Web Shell to a Web Server,mapped
+CVE-2012-2122,CWE-287,CAPEC-94,Adversary in the Middle (AiTM),mapped
+CVE-2016-5195,CWE-362,CAPEC-26,Leveraging Race Conditions,mapped
+CVE-2016-5195,CWE-362,CAPEC-29,Leveraging Time-of-Check and Time-of-Use (TOCTOU) Race Conditions,mapped
+CVE-2017-0144,,,,no_cwe
+CVE-2017-5638,CWE-755,,,no_capec
+CVE-2017-7494,CWE-94,CAPEC-242,Code Injection,mapped
+CVE-2017-7494,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,mapped
+CVE-2017-7494,CWE-94,CAPEC-77,Manipulating User-Controlled Variables,mapped
+CVE-2018-15473,CWE-362,CAPEC-26,Leveraging Race Conditions,mapped
+CVE-2018-15473,CWE-362,CAPEC-29,Leveraging Time-of-Check and Time-of-Use (TOCTOU) Race Conditions,mapped
+CVE-2018-7600,CWE-20,CAPEC-10,Buffer Overflow via Environment Variables,mapped
+CVE-2018-7600,CWE-20,CAPEC-101,Server Side Include (SSI) Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-104,Cross Zone Scripting,mapped
+CVE-2018-7600,CWE-20,CAPEC-108,Command Line Execution through SQL Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-109,Object Relational Mapping Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-110,SQL Injection through SOAP Parameter Tampering,mapped
+CVE-2018-7600,CWE-20,CAPEC-120,Double Encoding,mapped
+CVE-2018-7600,CWE-20,CAPEC-13,Subverting Environment Variable Values,mapped
+CVE-2018-7600,CWE-20,CAPEC-135,Format String Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-136,LDAP Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-14,Client-side Injection-induced Buffer Overflow,mapped
+CVE-2018-7600,CWE-20,CAPEC-153,Input Data Manipulation,mapped
+CVE-2018-7600,CWE-20,CAPEC-182,Flash Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-209,XSS Using MIME Type Mismatch,mapped
+CVE-2018-7600,CWE-20,CAPEC-22,Exploiting Trust in Client,mapped
+CVE-2018-7600,CWE-20,CAPEC-23,File Content Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-230,Serialized Data with Nested Payloads,mapped
+CVE-2018-7600,CWE-20,CAPEC-231,Oversized Serialized Data Payloads,mapped
+CVE-2018-7600,CWE-20,CAPEC-24,Filter Failure through Buffer Overflow,mapped
+CVE-2018-7600,CWE-20,CAPEC-250,XML Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-261,Fuzzing for garnering other adjacent user/sensitive data,mapped
+CVE-2018-7600,CWE-20,CAPEC-267,Leverage Alternate Encoding,mapped
+CVE-2018-7600,CWE-20,CAPEC-28,Fuzzing,mapped
+CVE-2018-7600,CWE-20,CAPEC-3,Using Leading 'Ghost' Character Sequences to Bypass Input Filters,mapped
+CVE-2018-7600,CWE-20,CAPEC-31,Accessing/Intercepting/Modifying HTTP Cookies,mapped
+CVE-2018-7600,CWE-20,CAPEC-42,MIME Conversion,mapped
+CVE-2018-7600,CWE-20,CAPEC-43,Exploiting Multiple Input Interpretation Layers,mapped
+CVE-2018-7600,CWE-20,CAPEC-45,Buffer Overflow via Symbolic Links,mapped
+CVE-2018-7600,CWE-20,CAPEC-46,Overflow Variables and Tags,mapped
+CVE-2018-7600,CWE-20,CAPEC-47,Buffer Overflow via Parameter Expansion,mapped
+CVE-2018-7600,CWE-20,CAPEC-473,Signature Spoof,mapped
+CVE-2018-7600,CWE-20,CAPEC-52,Embedding NULL Bytes,mapped
+CVE-2018-7600,CWE-20,CAPEC-53,"Postfix, Null Terminate, and Backslash",mapped
+CVE-2018-7600,CWE-20,CAPEC-588,DOM-Based XSS,mapped
+CVE-2018-7600,CWE-20,CAPEC-63,Cross-Site Scripting (XSS),mapped
+CVE-2018-7600,CWE-20,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,mapped
+CVE-2018-7600,CWE-20,CAPEC-664,Server Side Request Forgery,mapped
+CVE-2018-7600,CWE-20,CAPEC-67,String Format Overflow in syslog(),mapped
+CVE-2018-7600,CWE-20,CAPEC-7,Blind SQL Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-71,Using Unicode Encoding to Bypass Validation Logic,mapped
+CVE-2018-7600,CWE-20,CAPEC-72,URL Encoding,mapped
+CVE-2018-7600,CWE-20,CAPEC-73,User-Controlled Filename,mapped
+CVE-2018-7600,CWE-20,CAPEC-78,Using Escaped Slashes in Alternate Encoding,mapped
+CVE-2018-7600,CWE-20,CAPEC-79,Using Slashes in Alternate Encoding,mapped
+CVE-2018-7600,CWE-20,CAPEC-8,Buffer Overflow in an API Call,mapped
+CVE-2018-7600,CWE-20,CAPEC-80,Using UTF-8 Encoding to Bypass Validation Logic,mapped
+CVE-2018-7600,CWE-20,CAPEC-81,Web Server Logs Tampering,mapped
+CVE-2018-7600,CWE-20,CAPEC-83,XPath Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-85,AJAX Footprinting,mapped
+CVE-2018-7600,CWE-20,CAPEC-88,OS Command Injection,mapped
+CVE-2018-7600,CWE-20,CAPEC-9,Buffer Overflow in Local Command-Line Utilities,mapped
+CVE-2019-0708,CWE-416,,,no_capec
+CVE-2019-11510,CWE-22,CAPEC-126,Path Traversal,mapped
+CVE-2019-11510,CWE-22,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,mapped
+CVE-2019-11510,CWE-22,CAPEC-76,Manipulating Web Input to File System Calls,mapped
+CVE-2019-11510,CWE-22,CAPEC-78,Using Escaped Slashes in Alternate Encoding,mapped
+CVE-2019-11510,CWE-22,CAPEC-79,Using Slashes in Alternate Encoding,mapped
+CVE-2020-1472,,,,no_cwe
+CVE-2021-22205,CWE-94,CAPEC-242,Code Injection,mapped
+CVE-2021-22205,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,mapped
+CVE-2021-22205,CWE-94,CAPEC-77,Manipulating User-Controlled Variables,mapped
+CVE-2021-26855,CWE-918,CAPEC-664,Server Side Request Forgery,mapped
+CVE-2021-3156,CWE-193,,,no_capec
+CVE-2021-34527,,,,no_cwe
+CVE-2021-4034,CWE-125,CAPEC-540,Overread Buffers,mapped
+CVE-2021-4034,CWE-787,,,no_capec
+CVE-2021-41773,CWE-22,CAPEC-126,Path Traversal,mapped
+CVE-2021-41773,CWE-22,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,mapped
+CVE-2021-41773,CWE-22,CAPEC-76,Manipulating Web Input to File System Calls,mapped
+CVE-2021-41773,CWE-22,CAPEC-78,Using Escaped Slashes in Alternate Encoding,mapped
+CVE-2021-41773,CWE-22,CAPEC-79,Using Slashes in Alternate Encoding,mapped
+CVE-2021-43798,CWE-22,CAPEC-126,Path Traversal,mapped
+CVE-2021-43798,CWE-22,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,mapped
+CVE-2021-43798,CWE-22,CAPEC-76,Manipulating Web Input to File System Calls,mapped
+CVE-2021-43798,CWE-22,CAPEC-78,Using Escaped Slashes in Alternate Encoding,mapped
+CVE-2021-43798,CWE-22,CAPEC-79,Using Slashes in Alternate Encoding,mapped
+CVE-2021-44228,CWE-20,CAPEC-10,Buffer Overflow via Environment Variables,mapped
+CVE-2021-44228,CWE-20,CAPEC-101,Server Side Include (SSI) Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-104,Cross Zone Scripting,mapped
+CVE-2021-44228,CWE-20,CAPEC-108,Command Line Execution through SQL Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-109,Object Relational Mapping Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-110,SQL Injection through SOAP Parameter Tampering,mapped
+CVE-2021-44228,CWE-20,CAPEC-120,Double Encoding,mapped
+CVE-2021-44228,CWE-20,CAPEC-13,Subverting Environment Variable Values,mapped
+CVE-2021-44228,CWE-20,CAPEC-135,Format String Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-136,LDAP Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-14,Client-side Injection-induced Buffer Overflow,mapped
+CVE-2021-44228,CWE-20,CAPEC-153,Input Data Manipulation,mapped
+CVE-2021-44228,CWE-20,CAPEC-182,Flash Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-209,XSS Using MIME Type Mismatch,mapped
+CVE-2021-44228,CWE-20,CAPEC-22,Exploiting Trust in Client,mapped
+CVE-2021-44228,CWE-20,CAPEC-23,File Content Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-230,Serialized Data with Nested Payloads,mapped
+CVE-2021-44228,CWE-20,CAPEC-231,Oversized Serialized Data Payloads,mapped
+CVE-2021-44228,CWE-20,CAPEC-24,Filter Failure through Buffer Overflow,mapped
+CVE-2021-44228,CWE-20,CAPEC-250,XML Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-261,Fuzzing for garnering other adjacent user/sensitive data,mapped
+CVE-2021-44228,CWE-20,CAPEC-267,Leverage Alternate Encoding,mapped
+CVE-2021-44228,CWE-20,CAPEC-28,Fuzzing,mapped
+CVE-2021-44228,CWE-20,CAPEC-3,Using Leading 'Ghost' Character Sequences to Bypass Input Filters,mapped
+CVE-2021-44228,CWE-20,CAPEC-31,Accessing/Intercepting/Modifying HTTP Cookies,mapped
+CVE-2021-44228,CWE-20,CAPEC-42,MIME Conversion,mapped
+CVE-2021-44228,CWE-20,CAPEC-43,Exploiting Multiple Input Interpretation Layers,mapped
+CVE-2021-44228,CWE-20,CAPEC-45,Buffer Overflow via Symbolic Links,mapped
+CVE-2021-44228,CWE-20,CAPEC-46,Overflow Variables and Tags,mapped
+CVE-2021-44228,CWE-20,CAPEC-47,Buffer Overflow via Parameter Expansion,mapped
+CVE-2021-44228,CWE-20,CAPEC-473,Signature Spoof,mapped
+CVE-2021-44228,CWE-20,CAPEC-52,Embedding NULL Bytes,mapped
+CVE-2021-44228,CWE-20,CAPEC-53,"Postfix, Null Terminate, and Backslash",mapped
+CVE-2021-44228,CWE-20,CAPEC-588,DOM-Based XSS,mapped
+CVE-2021-44228,CWE-20,CAPEC-63,Cross-Site Scripting (XSS),mapped
+CVE-2021-44228,CWE-20,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,mapped
+CVE-2021-44228,CWE-20,CAPEC-664,Server Side Request Forgery,mapped
+CVE-2021-44228,CWE-20,CAPEC-67,String Format Overflow in syslog(),mapped
+CVE-2021-44228,CWE-20,CAPEC-7,Blind SQL Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-71,Using Unicode Encoding to Bypass Validation Logic,mapped
+CVE-2021-44228,CWE-20,CAPEC-72,URL Encoding,mapped
+CVE-2021-44228,CWE-20,CAPEC-73,User-Controlled Filename,mapped
+CVE-2021-44228,CWE-20,CAPEC-78,Using Escaped Slashes in Alternate Encoding,mapped
+CVE-2021-44228,CWE-20,CAPEC-79,Using Slashes in Alternate Encoding,mapped
+CVE-2021-44228,CWE-20,CAPEC-8,Buffer Overflow in an API Call,mapped
+CVE-2021-44228,CWE-20,CAPEC-80,Using UTF-8 Encoding to Bypass Validation Logic,mapped
+CVE-2021-44228,CWE-20,CAPEC-81,Web Server Logs Tampering,mapped
+CVE-2021-44228,CWE-20,CAPEC-83,XPath Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-85,AJAX Footprinting,mapped
+CVE-2021-44228,CWE-20,CAPEC-88,OS Command Injection,mapped
+CVE-2021-44228,CWE-20,CAPEC-9,Buffer Overflow in Local Command-Line Utilities,mapped
+CVE-2021-44228,CWE-400,CAPEC-147,XML Ping of the Death,mapped
+CVE-2021-44228,CWE-400,CAPEC-227,Sustained Client Engagement,mapped
+CVE-2021-44228,CWE-400,CAPEC-492,Regular Expression Exponential Blowup,mapped
+CVE-2021-44228,CWE-502,CAPEC-586,Object Injection,mapped
+CVE-2021-44228,CWE-917,,,no_capec
+CVE-2022-0847,CWE-665,CAPEC-26,Leveraging Race Conditions,mapped
+CVE-2022-0847,CWE-665,CAPEC-29,Leveraging Time-of-Check and Time-of-Use (TOCTOU) Race Conditions,mapped
+CVE-2022-22965,CWE-94,CAPEC-242,Code Injection,mapped
+CVE-2022-22965,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,mapped
+CVE-2022-22965,CWE-94,CAPEC-77,Manipulating User-Controlled Variables,mapped
+CVE-2022-26134,CWE-917,,,no_capec

@@ -1,0 +1,177 @@
+cve,cwe,capec,capec_name,attack_id,attack_name,tactics,status,stride
+CVE-2011-2523,CWE-78,CAPEC-108,Command Line Execution through SQL Injection,,,,no_attack_mapping,Tampering
+CVE-2011-2523,CWE-78,CAPEC-15,Command Delimiters,,,,no_attack_mapping,Tampering
+CVE-2011-2523,CWE-78,CAPEC-43,Exploiting Multiple Input Interpretation Layers,,,,no_attack_mapping,Tampering
+CVE-2011-2523,CWE-78,CAPEC-6,Argument Injection,,,,no_attack_mapping,Tampering
+CVE-2011-2523,CWE-78,CAPEC-88,OS Command Injection,,,,no_attack_mapping,Tampering
+CVE-2012-2122,CWE-287,CAPEC-114,Authentication Abuse,T1548,Abuse Elevation Control Mechanism,privilege-escalation,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-115,Authentication Bypass,T1548,Abuse Elevation Control Mechanism,privilege-escalation,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-151,Identity Spoofing,,,,no_attack_mapping,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-194,Fake the Source of Data,,,,no_attack_mapping,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-22,Exploiting Trust in Client,,,,no_attack_mapping,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-57,Utilizing REST's Trust in the System Resource to Obtain Sensitive Data,T1040,Network Sniffing,credential-access;discovery,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-593,Session Hijacking,T1185,Browser Session Hijacking,collection,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-593,Session Hijacking,T1550.001,Application Access Token,lateral-movement,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-593,Session Hijacking,T1563,Remote Service Session Hijacking,lateral-movement,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-633,Token Impersonation,T1134,Access Token Manipulation,privilege-escalation;stealth,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-650,Upload a Web Shell to a Web Server,T1505.003,Web Shell,persistence,mapped,Spoofing
+CVE-2012-2122,CWE-287,CAPEC-94,Adversary in the Middle (AiTM),T1557,Adversary-in-the-Middle,collection;credential-access,mapped,Spoofing
+CVE-2016-5195,CWE-362,CAPEC-26,Leveraging Race Conditions,,,,no_attack_mapping,Elevation of Privilege
+CVE-2016-5195,CWE-362,CAPEC-29,Leveraging Time-of-Check and Time-of-Use (TOCTOU) Race Conditions,,,,no_attack_mapping,Elevation of Privilege
+CVE-2017-0144,,,,,,,no_cwe,Tampering
+CVE-2017-5638,CWE-755,,,,,,no_capec,Tampering
+CVE-2017-7494,CWE-94,CAPEC-242,Code Injection,,,,no_attack_mapping,Tampering
+CVE-2017-7494,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.006,HTML Smuggling,stealth,mapped,Tampering
+CVE-2017-7494,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.009,Embedded Payloads,stealth,mapped,Tampering
+CVE-2017-7494,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1564.009,Resource Forking,stealth,mapped,Tampering
+CVE-2017-7494,CWE-94,CAPEC-77,Manipulating User-Controlled Variables,,,,no_attack_mapping,Tampering
+CVE-2018-15473,CWE-362,CAPEC-26,Leveraging Race Conditions,,,,no_attack_mapping,Information Disclosure
+CVE-2018-15473,CWE-362,CAPEC-29,Leveraging Time-of-Check and Time-of-Use (TOCTOU) Race Conditions,,,,no_attack_mapping,Information Disclosure
+CVE-2018-7600,CWE-20,CAPEC-10,Buffer Overflow via Environment Variables,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-101,Server Side Include (SSI) Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-104,Cross Zone Scripting,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-108,Command Line Execution through SQL Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-109,Object Relational Mapping Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-110,SQL Injection through SOAP Parameter Tampering,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-120,Double Encoding,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-13,Subverting Environment Variable Values,T1562.003,,,not_in_attack_version,Tampering
+CVE-2018-7600,CWE-20,CAPEC-13,Subverting Environment Variable Values,T1574.006,Dynamic Linker Hijacking,execution;stealth,mapped,Tampering
+CVE-2018-7600,CWE-20,CAPEC-13,Subverting Environment Variable Values,T1574.007,Path Interception by PATH Environment Variable,execution;stealth,mapped,Tampering
+CVE-2018-7600,CWE-20,CAPEC-135,Format String Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-136,LDAP Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-14,Client-side Injection-induced Buffer Overflow,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-153,Input Data Manipulation,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-182,Flash Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-209,XSS Using MIME Type Mismatch,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-22,Exploiting Trust in Client,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-23,File Content Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-230,Serialized Data with Nested Payloads,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-231,Oversized Serialized Data Payloads,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-24,Filter Failure through Buffer Overflow,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-250,XML Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-261,Fuzzing for garnering other adjacent user/sensitive data,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-267,Leverage Alternate Encoding,T1027,Obfuscated Files or Information,stealth,mapped,Tampering
+CVE-2018-7600,CWE-20,CAPEC-28,Fuzzing,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-3,Using Leading 'Ghost' Character Sequences to Bypass Input Filters,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-31,Accessing/Intercepting/Modifying HTTP Cookies,T1539,Steal Web Session Cookie,credential-access,mapped,Tampering
+CVE-2018-7600,CWE-20,CAPEC-42,MIME Conversion,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-43,Exploiting Multiple Input Interpretation Layers,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-45,Buffer Overflow via Symbolic Links,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-46,Overflow Variables and Tags,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-47,Buffer Overflow via Parameter Expansion,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-473,Signature Spoof,T1036.001,Invalid Code Signature,stealth,mapped,Tampering
+CVE-2018-7600,CWE-20,CAPEC-473,Signature Spoof,T1553.002,Code Signing,defense-impairment,mapped,Tampering
+CVE-2018-7600,CWE-20,CAPEC-52,Embedding NULL Bytes,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-53,"Postfix, Null Terminate, and Backslash",,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-588,DOM-Based XSS,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-63,Cross-Site Scripting (XSS),,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-664,Server Side Request Forgery,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-67,String Format Overflow in syslog(),,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-7,Blind SQL Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-71,Using Unicode Encoding to Bypass Validation Logic,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-72,URL Encoding,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-73,User-Controlled Filename,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-78,Using Escaped Slashes in Alternate Encoding,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-79,Using Slashes in Alternate Encoding,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-8,Buffer Overflow in an API Call,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-80,Using UTF-8 Encoding to Bypass Validation Logic,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-81,Web Server Logs Tampering,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-83,XPath Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-85,AJAX Footprinting,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-88,OS Command Injection,,,,no_attack_mapping,Tampering
+CVE-2018-7600,CWE-20,CAPEC-9,Buffer Overflow in Local Command-Line Utilities,,,,no_attack_mapping,Tampering
+CVE-2019-0708,CWE-416,,,,,,no_capec,Tampering
+CVE-2019-11510,CWE-22,CAPEC-126,Path Traversal,,,,no_attack_mapping,Information Disclosure
+CVE-2019-11510,CWE-22,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,,,,no_attack_mapping,Information Disclosure
+CVE-2019-11510,CWE-22,CAPEC-76,Manipulating Web Input to File System Calls,,,,no_attack_mapping,Information Disclosure
+CVE-2019-11510,CWE-22,CAPEC-78,Using Escaped Slashes in Alternate Encoding,,,,no_attack_mapping,Information Disclosure
+CVE-2019-11510,CWE-22,CAPEC-79,Using Slashes in Alternate Encoding,,,,no_attack_mapping,Information Disclosure
+CVE-2020-1472,,,,,,,no_cwe,Elevation of Privilege
+CVE-2021-22205,CWE-94,CAPEC-242,Code Injection,,,,no_attack_mapping,Tampering
+CVE-2021-22205,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.006,HTML Smuggling,stealth,mapped,Tampering
+CVE-2021-22205,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.009,Embedded Payloads,stealth,mapped,Tampering
+CVE-2021-22205,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1564.009,Resource Forking,stealth,mapped,Tampering
+CVE-2021-22205,CWE-94,CAPEC-77,Manipulating User-Controlled Variables,,,,no_attack_mapping,Tampering
+CVE-2021-26855,CWE-918,CAPEC-664,Server Side Request Forgery,,,,no_attack_mapping,Information Disclosure
+CVE-2021-3156,CWE-193,,,,,,no_capec,Elevation of Privilege
+CVE-2021-34527,,,,,,,no_cwe,Elevation of Privilege
+CVE-2021-4034,CWE-125,CAPEC-540,Overread Buffers,,,,no_attack_mapping,Elevation of Privilege
+CVE-2021-4034,CWE-787,,,,,,no_capec,Elevation of Privilege
+CVE-2021-41773,CWE-22,CAPEC-126,Path Traversal,,,,no_attack_mapping,Information Disclosure
+CVE-2021-41773,CWE-22,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,,,,no_attack_mapping,Information Disclosure
+CVE-2021-41773,CWE-22,CAPEC-76,Manipulating Web Input to File System Calls,,,,no_attack_mapping,Information Disclosure
+CVE-2021-41773,CWE-22,CAPEC-78,Using Escaped Slashes in Alternate Encoding,,,,no_attack_mapping,Information Disclosure
+CVE-2021-41773,CWE-22,CAPEC-79,Using Slashes in Alternate Encoding,,,,no_attack_mapping,Information Disclosure
+CVE-2021-43798,CWE-22,CAPEC-126,Path Traversal,,,,no_attack_mapping,Information Disclosure
+CVE-2021-43798,CWE-22,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,,,,no_attack_mapping,Information Disclosure
+CVE-2021-43798,CWE-22,CAPEC-76,Manipulating Web Input to File System Calls,,,,no_attack_mapping,Information Disclosure
+CVE-2021-43798,CWE-22,CAPEC-78,Using Escaped Slashes in Alternate Encoding,,,,no_attack_mapping,Information Disclosure
+CVE-2021-43798,CWE-22,CAPEC-79,Using Slashes in Alternate Encoding,,,,no_attack_mapping,Information Disclosure
+CVE-2021-44228,CWE-20,CAPEC-10,Buffer Overflow via Environment Variables,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-101,Server Side Include (SSI) Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-104,Cross Zone Scripting,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-108,Command Line Execution through SQL Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-109,Object Relational Mapping Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-110,SQL Injection through SOAP Parameter Tampering,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-120,Double Encoding,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-13,Subverting Environment Variable Values,T1562.003,,,not_in_attack_version,Tampering
+CVE-2021-44228,CWE-20,CAPEC-13,Subverting Environment Variable Values,T1574.006,Dynamic Linker Hijacking,execution;stealth,mapped,Tampering
+CVE-2021-44228,CWE-20,CAPEC-13,Subverting Environment Variable Values,T1574.007,Path Interception by PATH Environment Variable,execution;stealth,mapped,Tampering
+CVE-2021-44228,CWE-20,CAPEC-135,Format String Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-136,LDAP Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-14,Client-side Injection-induced Buffer Overflow,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-153,Input Data Manipulation,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-182,Flash Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-209,XSS Using MIME Type Mismatch,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-22,Exploiting Trust in Client,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-23,File Content Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-230,Serialized Data with Nested Payloads,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-231,Oversized Serialized Data Payloads,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-24,Filter Failure through Buffer Overflow,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-250,XML Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-261,Fuzzing for garnering other adjacent user/sensitive data,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-267,Leverage Alternate Encoding,T1027,Obfuscated Files or Information,stealth,mapped,Tampering
+CVE-2021-44228,CWE-20,CAPEC-28,Fuzzing,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-3,Using Leading 'Ghost' Character Sequences to Bypass Input Filters,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-31,Accessing/Intercepting/Modifying HTTP Cookies,T1539,Steal Web Session Cookie,credential-access,mapped,Tampering
+CVE-2021-44228,CWE-20,CAPEC-42,MIME Conversion,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-43,Exploiting Multiple Input Interpretation Layers,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-45,Buffer Overflow via Symbolic Links,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-46,Overflow Variables and Tags,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-47,Buffer Overflow via Parameter Expansion,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-473,Signature Spoof,T1036.001,Invalid Code Signature,stealth,mapped,Tampering
+CVE-2021-44228,CWE-20,CAPEC-473,Signature Spoof,T1553.002,Code Signing,defense-impairment,mapped,Tampering
+CVE-2021-44228,CWE-20,CAPEC-52,Embedding NULL Bytes,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-53,"Postfix, Null Terminate, and Backslash",,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-588,DOM-Based XSS,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-63,Cross-Site Scripting (XSS),,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-64,Using Slashes and URL Encoding Combined to Bypass Validation Logic,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-664,Server Side Request Forgery,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-67,String Format Overflow in syslog(),,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-7,Blind SQL Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-71,Using Unicode Encoding to Bypass Validation Logic,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-72,URL Encoding,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-73,User-Controlled Filename,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-78,Using Escaped Slashes in Alternate Encoding,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-79,Using Slashes in Alternate Encoding,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-8,Buffer Overflow in an API Call,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-80,Using UTF-8 Encoding to Bypass Validation Logic,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-81,Web Server Logs Tampering,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-83,XPath Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-85,AJAX Footprinting,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-88,OS Command Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-20,CAPEC-9,Buffer Overflow in Local Command-Line Utilities,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-400,CAPEC-147,XML Ping of the Death,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-400,CAPEC-227,Sustained Client Engagement,T1499,Endpoint Denial of Service,impact,mapped,Tampering
+CVE-2021-44228,CWE-400,CAPEC-492,Regular Expression Exponential Blowup,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-502,CAPEC-586,Object Injection,,,,no_attack_mapping,Tampering
+CVE-2021-44228,CWE-917,,,,,,no_capec,Tampering
+CVE-2022-0847,CWE-665,CAPEC-26,Leveraging Race Conditions,,,,no_attack_mapping,Elevation of Privilege
+CVE-2022-0847,CWE-665,CAPEC-29,Leveraging Time-of-Check and Time-of-Use (TOCTOU) Race Conditions,,,,no_attack_mapping,Elevation of Privilege
+CVE-2022-22965,CWE-94,CAPEC-242,Code Injection,,,,no_attack_mapping,Tampering
+CVE-2022-22965,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.006,HTML Smuggling,stealth,mapped,Tampering
+CVE-2022-22965,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.009,Embedded Payloads,stealth,mapped,Tampering
+CVE-2022-22965,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1564.009,Resource Forking,stealth,mapped,Tampering
+CVE-2022-22965,CWE-94,CAPEC-77,Manipulating User-Controlled Variables,,,,no_attack_mapping,Tampering
+CVE-2022-26134,CWE-917,,,,,,no_capec,Tampering

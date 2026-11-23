@@ -1,0 +1,756 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d13" for="edge" attr.name="grants" attr.type="string" />
+  <key id="d12" for="edge" attr.name="trust_type" attr.type="string" />
+  <key id="d11" for="edge" attr.name="trust_id" attr.type="string" />
+  <key id="d10" for="edge" attr.name="data" attr.type="string" />
+  <key id="d9" for="edge" attr.name="protocol" attr.type="string" />
+  <key id="d8" for="edge" attr.name="flow_id" attr.type="string" />
+  <key id="d7" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d6" for="node" attr.name="port" attr.type="long" />
+  <key id="d5" for="node" attr.name="product" attr.type="string" />
+  <key id="d4" for="node" attr.name="criticality" attr.type="long" />
+  <key id="d3" for="node" attr.name="zone" attr.type="string" />
+  <key id="d2" for="node" attr.name="trusted" attr.type="boolean" />
+  <key id="d1" for="node" attr.name="name" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="zone:internet">
+      <data key="d0">zone</data>
+      <data key="d1">internet</data>
+      <data key="d2">False</data>
+    </node>
+    <node id="zone:dmz">
+      <data key="d0">zone</data>
+      <data key="d1">dmz</data>
+      <data key="d2">False</data>
+    </node>
+    <node id="zone:corp-lan">
+      <data key="d0">zone</data>
+      <data key="d1">corp-lan</data>
+      <data key="d2">True</data>
+    </node>
+    <node id="zone:server-lan">
+      <data key="d0">zone</data>
+      <data key="d1">server-lan</data>
+      <data key="d2">True</data>
+    </node>
+    <node id="zone:dev-lan">
+      <data key="d0">zone</data>
+      <data key="d1">dev-lan</data>
+      <data key="d2">True</data>
+    </node>
+    <node id="zone:db-zone">
+      <data key="d0">zone</data>
+      <data key="d1">db-zone</data>
+      <data key="d2">True</data>
+    </node>
+    <node id="zone:mgmt">
+      <data key="d0">zone</data>
+      <data key="d1">mgmt</data>
+      <data key="d2">True</data>
+    </node>
+    <node id="H01">
+      <data key="d0">host</data>
+      <data key="d1">web-shop</data>
+      <data key="d3">dmz</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="H01:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">Apache httpd</data>
+      <data key="d6">80</data>
+    </node>
+    <node id="H01:service:1">
+      <data key="d0">service</data>
+      <data key="d1">https</data>
+      <data key="d5">Apache httpd</data>
+      <data key="d6">443</data>
+    </node>
+    <node id="H02">
+      <data key="d0">host</data>
+      <data key="d1">dns</data>
+      <data key="d3">dmz</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="H02:service:0">
+      <data key="d0">service</data>
+      <data key="d1">dns</data>
+      <data key="d5">BIND</data>
+      <data key="d6">53</data>
+    </node>
+    <node id="H03">
+      <data key="d0">host</data>
+      <data key="d1">mail-gw</data>
+      <data key="d3">dmz</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="H03:service:0">
+      <data key="d0">service</data>
+      <data key="d1">smtp</data>
+      <data key="d5">Microsoft Exchange Server</data>
+      <data key="d6">25</data>
+    </node>
+    <node id="H03:service:1">
+      <data key="d0">service</data>
+      <data key="d1">https</data>
+      <data key="d5">Microsoft Exchange Server</data>
+      <data key="d6">443</data>
+    </node>
+    <node id="H04">
+      <data key="d0">host</data>
+      <data key="d1">vpn-gw</data>
+      <data key="d3">dmz</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="H04:service:0">
+      <data key="d0">service</data>
+      <data key="d1">https</data>
+      <data key="d5">Pulse Connect Secure</data>
+      <data key="d6">443</data>
+    </node>
+    <node id="H05">
+      <data key="d0">host</data>
+      <data key="d1">ftp-partners</data>
+      <data key="d3">dmz</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="H05:service:0">
+      <data key="d0">service</data>
+      <data key="d1">ftp</data>
+      <data key="d5">vsftpd</data>
+      <data key="d6">21</data>
+    </node>
+    <node id="H06">
+      <data key="d0">host</data>
+      <data key="d1">reverse-proxy</data>
+      <data key="d3">dmz</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="H06:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">nginx</data>
+      <data key="d6">80</data>
+    </node>
+    <node id="H07">
+      <data key="d0">host</data>
+      <data key="d1">ws-reception</data>
+      <data key="d3">corp-lan</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="H07:service:0">
+      <data key="d0">service</data>
+      <data key="d1">smb</data>
+      <data key="d5">SMBv1</data>
+      <data key="d6">445</data>
+    </node>
+    <node id="H08">
+      <data key="d0">host</data>
+      <data key="d1">ws-finance</data>
+      <data key="d3">corp-lan</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="H08:service:0">
+      <data key="d0">service</data>
+      <data key="d1">rdp</data>
+      <data key="d5">Microsoft RDP</data>
+      <data key="d6">3389</data>
+    </node>
+    <node id="H09">
+      <data key="d0">host</data>
+      <data key="d1">ws-engineer</data>
+      <data key="d3">corp-lan</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="H09:service:0">
+      <data key="d0">service</data>
+      <data key="d1">polkit</data>
+      <data key="d5">polkit</data>
+      <data key="d6">0</data>
+    </node>
+    <node id="H10">
+      <data key="d0">host</data>
+      <data key="d1">ws-hr</data>
+      <data key="d3">corp-lan</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="H10:service:0">
+      <data key="d0">service</data>
+      <data key="d1">spooler</data>
+      <data key="d5">Print Spooler</data>
+      <data key="d6">445</data>
+    </node>
+    <node id="H11">
+      <data key="d0">host</data>
+      <data key="d1">ws-admin</data>
+      <data key="d3">corp-lan</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="H11:service:0">
+      <data key="d0">service</data>
+      <data key="d1">sudo</data>
+      <data key="d5">sudo</data>
+      <data key="d6">0</data>
+    </node>
+    <node id="H11:service:1">
+      <data key="d0">service</data>
+      <data key="d1">ssh</data>
+      <data key="d5">OpenSSH</data>
+      <data key="d6">22</data>
+    </node>
+    <node id="H12">
+      <data key="d0">host</data>
+      <data key="d1">printer-floor2</data>
+      <data key="d3">corp-lan</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="H12:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">Embedded web UI</data>
+      <data key="d6">80</data>
+    </node>
+    <node id="H13">
+      <data key="d0">host</data>
+      <data key="d1">dc01</data>
+      <data key="d3">server-lan</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="H13:service:0">
+      <data key="d0">service</data>
+      <data key="d1">ldap</data>
+      <data key="d5">Active Directory</data>
+      <data key="d6">389</data>
+    </node>
+    <node id="H13:service:1">
+      <data key="d0">service</data>
+      <data key="d1">smb</data>
+      <data key="d5">Active Directory</data>
+      <data key="d6">445</data>
+    </node>
+    <node id="H13:service:2">
+      <data key="d0">service</data>
+      <data key="d1">netlogon</data>
+      <data key="d5">Netlogon</data>
+      <data key="d6">445</data>
+    </node>
+    <node id="H14">
+      <data key="d0">host</data>
+      <data key="d1">fileserver</data>
+      <data key="d3">server-lan</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="H14:service:0">
+      <data key="d0">service</data>
+      <data key="d1">smb</data>
+      <data key="d5">Samba</data>
+      <data key="d6">445</data>
+    </node>
+    <node id="H15">
+      <data key="d0">host</data>
+      <data key="d1">wiki</data>
+      <data key="d3">server-lan</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="H15:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">Atlassian Confluence</data>
+      <data key="d6">8090</data>
+    </node>
+    <node id="H16">
+      <data key="d0">host</data>
+      <data key="d1">gitlab</data>
+      <data key="d3">server-lan</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="H16:service:0">
+      <data key="d0">service</data>
+      <data key="d1">https</data>
+      <data key="d5">GitLab CE</data>
+      <data key="d6">443</data>
+    </node>
+    <node id="H16:service:1">
+      <data key="d0">service</data>
+      <data key="d1">ssh</data>
+      <data key="d5">OpenSSH</data>
+      <data key="d6">22</data>
+    </node>
+    <node id="H17">
+      <data key="d0">host</data>
+      <data key="d1">app-server</data>
+      <data key="d3">server-lan</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="H17:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">Apache Struts</data>
+      <data key="d6">8080</data>
+    </node>
+    <node id="H18">
+      <data key="d0">host</data>
+      <data key="d1">backup</data>
+      <data key="d3">server-lan</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="H18:service:0">
+      <data key="d0">service</data>
+      <data key="d1">ssh</data>
+      <data key="d5">OpenSSH</data>
+      <data key="d6">22</data>
+    </node>
+    <node id="H18:service:1">
+      <data key="d0">service</data>
+      <data key="d1">kernel</data>
+      <data key="d5">Linux kernel</data>
+      <data key="d6">0</data>
+    </node>
+    <node id="H19">
+      <data key="d0">host</data>
+      <data key="d1">log-server</data>
+      <data key="d3">server-lan</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="H19:service:0">
+      <data key="d0">service</data>
+      <data key="d1">logstash</data>
+      <data key="d5">Apache Log4j2 (Logstash)</data>
+      <data key="d6">5044</data>
+    </node>
+    <node id="H20">
+      <data key="d0">host</data>
+      <data key="d1">db-customers</data>
+      <data key="d3">db-zone</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="H20:service:0">
+      <data key="d0">service</data>
+      <data key="d1">mysql</data>
+      <data key="d5">MySQL</data>
+      <data key="d6">3306</data>
+    </node>
+    <node id="H20:service:1">
+      <data key="d0">service</data>
+      <data key="d1">kernel</data>
+      <data key="d5">Linux kernel</data>
+      <data key="d6">0</data>
+    </node>
+    <node id="H21">
+      <data key="d0">host</data>
+      <data key="d1">db-finance</data>
+      <data key="d3">db-zone</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="H21:service:0">
+      <data key="d0">service</data>
+      <data key="d1">postgres</data>
+      <data key="d5">PostgreSQL</data>
+      <data key="d6">5432</data>
+    </node>
+    <node id="H21:service:1">
+      <data key="d0">service</data>
+      <data key="d1">polkit</data>
+      <data key="d5">polkit</data>
+      <data key="d6">0</data>
+    </node>
+    <node id="H22">
+      <data key="d0">host</data>
+      <data key="d1">db-hr</data>
+      <data key="d3">db-zone</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="H22:service:0">
+      <data key="d0">service</data>
+      <data key="d1">postgres</data>
+      <data key="d5">PostgreSQL</data>
+      <data key="d6">5432</data>
+    </node>
+    <node id="H23">
+      <data key="d0">host</data>
+      <data key="d1">dev-ws1</data>
+      <data key="d3">dev-lan</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="H23:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">Spring Framework on Tomcat</data>
+      <data key="d6">8080</data>
+    </node>
+    <node id="H24">
+      <data key="d0">host</data>
+      <data key="d1">test-cms</data>
+      <data key="d3">dev-lan</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="H24:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">Drupal</data>
+      <data key="d6">80</data>
+    </node>
+    <node id="H25">
+      <data key="d0">host</data>
+      <data key="d1">ci-runner</data>
+      <data key="d3">dev-lan</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="H25:service:0">
+      <data key="d0">service</data>
+      <data key="d1">sudo</data>
+      <data key="d5">sudo</data>
+      <data key="d6">0</data>
+    </node>
+    <node id="H25:service:1">
+      <data key="d0">service</data>
+      <data key="d1">ssh</data>
+      <data key="d5">OpenSSH</data>
+      <data key="d6">22</data>
+    </node>
+    <node id="H26">
+      <data key="d0">host</data>
+      <data key="d1">jump-host</data>
+      <data key="d3">mgmt</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="H26:service:0">
+      <data key="d0">service</data>
+      <data key="d1">ssh</data>
+      <data key="d5">OpenSSH</data>
+      <data key="d6">22</data>
+    </node>
+    <node id="H27">
+      <data key="d0">host</data>
+      <data key="d1">monitoring</data>
+      <data key="d3">mgmt</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="H27:service:0">
+      <data key="d0">service</data>
+      <data key="d1">http</data>
+      <data key="d5">Grafana</data>
+      <data key="d6">3000</data>
+    </node>
+    <node id="ext-customer">
+      <data key="d0">external_entity</data>
+      <data key="d1">ext-customer</data>
+    </node>
+    <node id="ext-partner">
+      <data key="d0">external_entity</data>
+      <data key="d1">ext-partner</data>
+    </node>
+    <node id="ext-employee">
+      <data key="d0">external_entity</data>
+      <data key="d1">ext-employee</data>
+    </node>
+    <edge source="zone:dmz" target="H01" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dmz" target="H02" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dmz" target="H03" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dmz" target="H04" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dmz" target="H05" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dmz" target="H06" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:corp-lan" target="H07" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:corp-lan" target="H08" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:corp-lan" target="H09" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:corp-lan" target="H10" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:corp-lan" target="H11" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:corp-lan" target="H12" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:server-lan" target="H13" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:server-lan" target="H14" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:server-lan" target="H15" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:server-lan" target="H16" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:server-lan" target="H17" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:server-lan" target="H18" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:server-lan" target="H19" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dev-lan" target="H23" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dev-lan" target="H24" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:dev-lan" target="H25" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:db-zone" target="H20" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:db-zone" target="H21" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:db-zone" target="H22" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:mgmt" target="H26" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="zone:mgmt" target="H27" id="0">
+      <data key="d7">contains</data>
+    </edge>
+    <edge source="H01" target="H01:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H01" target="H01:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H01" target="H17" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F2</data>
+      <data key="d9">HTTP</data>
+      <data key="d10">order-requests</data>
+    </edge>
+    <edge source="H02" target="H02:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H03" target="H03:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H03" target="H03:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H04" target="H04:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H05" target="H05:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H06" target="H06:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H07" target="H07:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H08" target="H08:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H09" target="H09:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H10" target="H10:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H11" target="H11:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H11" target="H11:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H11" target="H13" id="0">
+      <data key="d7">trust</data>
+      <data key="d11">T6</data>
+      <data key="d12">cached-domain-admin-credentials</data>
+      <data key="d13">root</data>
+    </edge>
+    <edge source="H12" target="H12:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H13" target="H13:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H13" target="H13:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H13" target="H13:service:2" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H13" target="H14" id="0">
+      <data key="d7">trust</data>
+      <data key="d11">T7</data>
+      <data key="d12">domain-admin</data>
+      <data key="d13">root</data>
+    </edge>
+    <edge source="H13" target="H26" id="0">
+      <data key="d7">trust</data>
+      <data key="d11">T8</data>
+      <data key="d12">domain-admin</data>
+      <data key="d13">root</data>
+    </edge>
+    <edge source="H14" target="H14:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H15" target="H15:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H16" target="H16:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H16" target="H16:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H16" target="H17" id="0">
+      <data key="d7">trust</data>
+      <data key="d11">T4</data>
+      <data key="d12">ci-deploy-key</data>
+      <data key="d13">user</data>
+    </edge>
+    <edge source="H17" target="H17:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H17" target="H20" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F3</data>
+      <data key="d9">MySQL</data>
+      <data key="d10">customer-records</data>
+    </edge>
+    <edge source="H17" target="H20" id="1">
+      <data key="d7">trust</data>
+      <data key="d11">T9</data>
+      <data key="d12">db-credentials-in-config</data>
+      <data key="d13">user</data>
+    </edge>
+    <edge source="H17" target="H21" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F4</data>
+      <data key="d9">PostgreSQL</data>
+      <data key="d10">invoices</data>
+    </edge>
+    <edge source="H18" target="H18:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H18" target="H18:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H18" target="H20" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F5</data>
+      <data key="d9">SSH</data>
+      <data key="d10">db-backup</data>
+    </edge>
+    <edge source="H18" target="H21" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F6</data>
+      <data key="d9">SSH</data>
+      <data key="d10">db-backup</data>
+    </edge>
+    <edge source="H18" target="H21" id="1">
+      <data key="d7">trust</data>
+      <data key="d11">T3</data>
+      <data key="d12">backup-agent-credentials</data>
+      <data key="d13">user</data>
+    </edge>
+    <edge source="H18" target="H22" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F7</data>
+      <data key="d9">SSH</data>
+      <data key="d10">db-backup</data>
+    </edge>
+    <edge source="H19" target="H19:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H19" target="H27" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F10</data>
+      <data key="d9">HTTP</data>
+      <data key="d10">metrics</data>
+    </edge>
+    <edge source="H20" target="H20:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H20" target="H20:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H21" target="H21:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H21" target="H21:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H22" target="H22:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H23" target="H23:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H24" target="H24:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H25" target="H25:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H25" target="H25:service:1" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H25" target="H16" id="0">
+      <data key="d7">trust</data>
+      <data key="d11">T5</data>
+      <data key="d12">runner-token</data>
+      <data key="d13">user</data>
+    </edge>
+    <edge source="H26" target="H26:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="H26" target="H18" id="0">
+      <data key="d7">trust</data>
+      <data key="d11">T1</data>
+      <data key="d12">ssh-key</data>
+      <data key="d13">user</data>
+    </edge>
+    <edge source="H26" target="H20" id="0">
+      <data key="d7">trust</data>
+      <data key="d11">T2</data>
+      <data key="d12">ssh-key</data>
+      <data key="d13">user</data>
+    </edge>
+    <edge source="H27" target="H27:service:0" id="0">
+      <data key="d7">provides</data>
+    </edge>
+    <edge source="ext-customer" target="H01" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F1</data>
+      <data key="d9">HTTPS</data>
+      <data key="d10">orders</data>
+    </edge>
+    <edge source="ext-partner" target="H05" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F8</data>
+      <data key="d9">FTP</data>
+      <data key="d10">partner-files</data>
+    </edge>
+    <edge source="ext-employee" target="H04" id="0">
+      <data key="d7">data_flow</data>
+      <data key="d8">F9</data>
+      <data key="d9">HTTPS</data>
+      <data key="d10">vpn-session</data>
+    </edge>
+  </graph>
+</graphml>

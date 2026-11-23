@@ -1,0 +1,68 @@
+source,destination,action,cve,trust_id,misconfig_id,reachable_from_scenario,validation_status,explanation
+H01:user,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H01:root,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H03:user,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H03:root,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H06:user,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H06:root,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H07:user,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H07:user,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H07:user,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H07:user,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H07:root,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H07:root,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H07:root,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H07:root,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H08:user,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H08:user,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H08:user,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H08:user,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H08:root,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H08:root,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H08:root,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H08:root,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H09:user,H09:root,local_privilege_escalation,CVE-2021-4034,,,NO,CONDITIONAL,Requires an existing OS user session and successful local exploitation.
+H09:user,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H09:user,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H09:user,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H09:user,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H09:root,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H09:root,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H09:root,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H09:root,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H10:user,H13:root,remote_privilege_escalation,CVE-2020-1472,,,YES,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H10:user,H15:user,remote_code_execution,CVE-2022-26134,,,YES,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H10:user,H17:user,remote_code_execution,CVE-2017-5638,,,YES,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H10:user,H26:user,ssh_password_guessing,,,MC2,YES,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H10:root,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H10:root,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H10:root,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H10:root,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H11:user,H11:root,local_privilege_escalation,CVE-2021-3156,,,NO,CONDITIONAL,Requires an existing OS user session and successful local exploitation.
+H11:user,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H11:user,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H11:user,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H11:user,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H11:root,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H11:root,H13:root,credential_based_access,,T6,,NO,CONDITIONAL,Declared trust relation; use of credentials still depends on authentication succeeding.
+H11:root,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H11:root,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H11:root,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H12:user,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H12:user,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H12:user,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H12:user,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H12:root,H13:root,remote_privilege_escalation,CVE-2020-1472,,,NO,CONDITIONAL,"Network access and a vulnerable service are necessary, but exploitation is not guaranteed."
+H12:root,H15:user,remote_code_execution,CVE-2022-26134,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H12:root,H17:user,remote_code_execution,CVE-2017-5638,,,NO,CONDITIONAL,Requires successful exploitation of the reachable vulnerable service.
+H12:root,H26:user,ssh_password_guessing,,,MC2,NO,STRONG_ASSUMPTION,No SSH lockout does not guarantee that a valid password can be guessed.
+H17:user,H20:db_user,credential_based_access,,T9,,YES,CONDITIONAL,"Database credentials grant db_user access, not operating-system access."
+H17:root,H20:db_user,credential_based_access,,T9,,NO,CONDITIONAL,"Database credentials grant db_user access, not operating-system access."
+H18:user,H18:root,local_privilege_escalation,CVE-2022-0847,,,YES,CONDITIONAL,Requires an existing OS user session and successful local exploitation.
+H20:user,H20:root,local_privilege_escalation,CVE-2016-5195,,,NO,CONDITIONAL,Requires an existing OS user session and successful local exploitation.
+H21:user,H21:root,local_privilege_escalation,CVE-2021-4034,,,NO,CONDITIONAL,Requires an existing OS user session and successful local exploitation.
+H25:user,H25:root,local_privilege_escalation,CVE-2021-3156,,,NO,CONDITIONAL,Requires an existing OS user session and successful local exploitation.
+H25:user,H16:user,credential_based_access,,T5,,NO,CONDITIONAL,Declared trust relation; use of credentials still depends on authentication succeeding.
+H25:root,H16:user,credential_based_access,,T5,,NO,CONDITIONAL,Declared trust relation; use of credentials still depends on authentication succeeding.
+H26:user,H18:user,credential_based_access,,T1,,YES,CONDITIONAL,Declared trust relation; use of credentials still depends on authentication succeeding.
+H26:root,H18:user,credential_based_access,,T1,,NO,CONDITIONAL,Declared trust relation; use of credentials still depends on authentication succeeding.

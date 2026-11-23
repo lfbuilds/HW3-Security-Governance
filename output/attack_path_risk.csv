@@ -1,0 +1,2 @@
+scenario,goal,path,actions,steps,mtao_hours,likelihood,impact,risk
+S2,G2,H10:user -> H13:root,CVE-2020-1472,1,24.0,0.8669,5,4.3344

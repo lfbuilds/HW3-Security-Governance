@@ -1,0 +1,22 @@
+id,element,stride_category,violated_property,description,trust_boundary_crossed,evidence,status
+TH-001,F2,Information Disclosure,Confidentiality,Potential interception of order-requests in transit,dmz -> server-lan,Declared HTTP data flow,candidate
+TH-002,F2,Tampering,Integrity,Potential unauthorized modification of order-requests in transit,dmz -> server-lan,Declared HTTP data flow,candidate
+TH-003,F8,Information Disclosure,Confidentiality,Potential interception of partner-files in transit,internet -> dmz,Declared FTP data flow,candidate
+TH-004,F8,Tampering,Integrity,Potential unauthorized modification of partner-files in transit,internet -> dmz,Declared FTP data flow,candidate
+TH-005,F10,Information Disclosure,Confidentiality,Potential interception of metrics in transit,server-lan -> mgmt,Declared HTTP data flow,candidate
+TH-006,F10,Tampering,Integrity,Potential unauthorized modification of metrics in transit,server-lan -> mgmt,Declared HTTP data flow,candidate
+TH-007,H01,Information Disclosure,Confidentiality,Potential unauthorized file access through vulnerable Apache httpd,None (host-level threat),CVE-2021-41773,candidate
+TH-008,H04,Information Disclosure,Confidentiality,Potential disclosure of sensitive VPN appliance files,None (host-level threat),CVE-2019-11510,candidate
+TH-009,H05,Tampering,Integrity,Potential unauthorized command execution through vulnerable FTP software,None (host-level threat),CVE-2011-2523,candidate
+TH-010,H09,Elevation of Privilege,Authorization,Potential local privilege escalation through polkit,None (host-level threat),CVE-2021-4034,candidate
+TH-011,H13,Elevation of Privilege,Authorization,Potential domain controller compromise through vulnerable Netlogon authentication,None (host-level threat),CVE-2020-1472,candidate
+TH-012,H17,Tampering,Integrity,Potential unauthorized application modification following remote code execution,None (host-level threat),CVE-2017-5638,candidate
+TH-013,H18,Elevation of Privilege,Authorization,Potential local privilege escalation through Dirty Pipe,None (host-level threat),CVE-2022-0847,candidate
+TH-014,H19,Tampering,Integrity,Potential code execution through vulnerable Log4j processing,None (host-level threat),CVE-2021-44228,candidate
+TH-015,H20,Spoofing,Authentication,Potential MySQL authentication bypass,None (host-level threat),CVE-2012-2122,candidate
+TH-016,H20,Elevation of Privilege,Authorization,Potential local privilege escalation through Dirty COW,None (host-level threat),CVE-2016-5195,candidate
+TH-017,H21,Elevation of Privilege,Authorization,Potential local privilege escalation through polkit,None (host-level threat),CVE-2021-4034,candidate
+TH-018,H27,Information Disclosure,Confidentiality,Potential unauthorized file disclosure through Grafana,None (host-level threat),CVE-2021-43798,candidate
+TH-019,H12,Spoofing,Authentication,Potential unauthorized access using default administrator credentials,None (host-level threat),MC1,candidate
+TH-020,H26,Spoofing,Authentication,Potential account impersonation through repeated SSH password attempts,None (host-level threat),MC2,candidate
+TH-021,H01,Denial of Service,Availability,Potential service disruption caused by excessive requests to the public web application,internet -> dmz,Internet access to H01 on TCP/HTTPS port 443 (transport protocol assumed),candidate
